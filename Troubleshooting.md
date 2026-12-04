@@ -3,6 +3,8 @@
 | What you see | First check |
 | --- | --- |
 | Setup asks for a different install folder | Pick an empty folder or the actual installed Project IV folder. Use the Xbox folder field for the game data. |
+| The download stopped | Run Setup again using the same installation folder. It resumes the `.part` file in the download cache on that drive. |
+| Setup reports a ZIP checksum mismatch | Use the ZIP from the same release as your Setup, or select **Online** to download it again. |
 | The Xbox folder is rejected | Point to the unpacked folder holding `game_scarlett_master.exe` and `appdata0.rpf`. The runtime performs the full build check when you start the game. |
 | Play returns you to Build | Use **Install DLSS** in the launcher if the NVIDIA libraries have yet to be installed in this copy of Project IV. |
 | The launcher window cannot open | Check that Microsoft Edge WebView2 Runtime is installed. For more detail, open `State/launch.log` in the installation folder. |

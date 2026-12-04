@@ -4,10 +4,16 @@ The preview was tested on Windows 11 x64 with an NVIDIA RTX GPU. The launcher us
 
 ## Windows Setup
 
+<img src="https://raw.githubusercontent.com/GenryTheFox0/Project-IV/main/assets/installer-preview-3.png" alt="Project IV Setup with the game, destination, package and shortcut cards" width="880">
+
 1. Download `Project-IV-Setup` from Releases. **RU / EN** at the top changes the installer language. [Releases](https://github.com/GenryTheFox0/Project-IV/releases)
-2. Choose a drive and a folder for Project IV. The display shows the unpacked size and available space on that drive. A new folder or an empty folder is fine.
+2. Choose a drive and a folder for Project IV. The destination card shows space needed for extraction and any remaining download. A new folder or an empty folder is fine.
 3. Optionally select your own unpacked Xbox Series 1.0.2.1 folder. Setup looks for `game_scarlett_master.exe` and `appdata0.rpf`. If you select a parent folder in **Browse** and it contains exactly one matching subfolder, Setup selects that subfolder for you.
-4. Choose whether to create a desktop shortcut and open the launcher. Press **Install** and wait for setup to verify and unpack the package.
+4. Choose whether to create a desktop shortcut and open the launcher. Press **Install**. Setup downloads the versioned Project IV ZIP from GitHub, verifies its SHA-256, then unpacks it. Use the same install folder to resume an interrupted download.
+
+## Offline setup
+
+Place the matching Project IV ZIP next to Setup or use **Choose ZIP** in the package card. Setup applies the same SHA-256 check in both modes. The portable ZIP can also be extracted into its own folder without running Setup.
 
 ## First play
 
