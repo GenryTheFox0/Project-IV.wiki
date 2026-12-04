@@ -21,4 +21,4 @@ The launcher offers Off and 2×–6×. The NVIDIA driver caps the available mult
 
 ## Media
 
-Switch between the cover, portrait and your own local photo or muted video. The music panel opens the artist's Bandcamp player on demand and can also play an audio file you select from your PC. [Official Justice single](https://etjusticepourtous.bandcamp.com/album/flower-in-a-hurricane-feat-tame-impala-sza-king-gizzard-the-lizard-wizard-from-gtavi)
+The launcher has the original Together, Lucia and Jason scene controls. It can show official online clips, a local photo or video, or the `media` and `cast` folders you choose with **Settings → Classic media folder**. The soundtrack panel opens the artist's Bandcamp player on demand and can also play an audio file you select from your PC. [Official Justice single](https://etjusticepourtous.bandcamp.com/album/flower-in-a-hurricane-feat-tame-impala-sza-king-gizzard-the-lizard-wizard-from-gtavi)
